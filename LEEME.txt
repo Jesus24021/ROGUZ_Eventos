@@ -1,0 +1,36 @@
+ROGUZ EVENTOS — V1.0
+Código fuente de la versión web desarrollada por Jesús Antonio Ramírez Guzmán.
+
+CÓMO PROBAR
+1. Extrae todo el ZIP en una carpeta.
+2. Abre index.html con Chrome, Edge o Firefox.
+   No requiere instalación ni conexión a un servidor para visualizar el sitio.
+3. Selecciona los servicios y completa el formulario con datos de prueba.
+   El botón Revisar solicitud prepara el mensaje. Continuar a WhatsApp abre
+   el chat con el texto preparado; no envía el mensaje automáticamente.
+
+OPCIÓN PARA DESARROLLO
+Abre la carpeta en Visual Studio Code. Puedes usar Live Server o, si tienes
+Python instalado, ejecutar: python -m http.server 8000
+y abrir http://localhost:8000/ en tu navegador.
+
+ARCHIVOS PRINCIPALES
+index.html — Estructura, textos y enlaces de redes sociales.
+styles.css — Estilos, animaciones y adaptación a móvil/tablet/escritorio.
+app.js — Datos del catálogo, galerías, selección de los servicios,
+validación del formulario y generación del mensaje de WhatsApp.
+assets/ — Logo, fotografías ilustrativas y fuentes locales (incluida licencia).
+
+INFORMACIÓN PENDIENTE
+Las dimensiones y fotografías son ilustrativas. Faltan las fotografías reales
+por servicio/medida, ubicación/cobertura y reglas de contratación de las barras.
+No hay precios, pagos, reservas automáticas, base de datos ni disponibilidad
+en tiempo real. La cotización final la determina el negocio.
+
+HOSTING
+La página es estática. Para publicarla en GitHub Pages, sube index.html,
+styles.css, app.js y assets/ conservando su estructura de carpetas.
+
+El ZIP contiene el mismo código web de la versión publicada y un archivo
+LEEME adicional. No incluye credenciales, historial Git ni configuración interna
+del alojamiento.
